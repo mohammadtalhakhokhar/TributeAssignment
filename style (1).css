@@ -1,0 +1,61 @@
+.navbar
+{display: flex;
+ background:  url(ALLAMA\ IQBALPIC.jpg);  
+ background-repeat: no-repeat;
+ background-color: black;
+ justify-content: end;
+ background-size: 250px;
+ padding: 50px;
+background-position: -70px;}
+
+
+
+ .navlink
+ {list-style: none;
+    display: flex;
+    gap: 15px;
+    font-size: 20px;
+text-decoration: none;
+}
+
+
+
+#Iqbal
+{text-align: center;
+font-size: 22px;
+padding: 10px;}
+
+
+
+#p
+{   margin-left: auto;
+    margin-right: auto;
+    width: 80%;}
+
+
+
+#footer
+{background-color: black;
+    color: aqua;
+    text-align: center;
+    margin: 40px;
+    font-size: 17px;
+padding: 20px;}
+    
+
+#f
+{
+background-color: black;
+color: white;}
+
+
+.navlink li a:hover
+{color: white;
+    background-color: red;}
+
+
+    .navlink a
+    {text-decoration: none;
+    color: white;
+padding: 5px;}
+
